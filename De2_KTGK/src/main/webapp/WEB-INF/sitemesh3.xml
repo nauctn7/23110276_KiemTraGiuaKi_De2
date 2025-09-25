@@ -1,0 +1,10 @@
+<sitemesh>
+  <!-- Layout admin -->
+  <mapping path="/home/admin" decorator="admin.jsp"/>
+  <mapping path="/admin/*" decorator="admin.jsp"/>
+
+  <!-- Layout user (mặc định) -->
+  <mapping path="/home/user" decorator="web.jsp"/>
+  <mapping path="/books" decorator="web.jsp"/>
+  <mapping path="/*" decorator="web.jsp"/>
+</sitemesh>
